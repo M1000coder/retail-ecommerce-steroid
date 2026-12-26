@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Product margin",
+    "kind": "margin",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Margin percent",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Markup price",
+    "kind": "markup",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Discount price",
+    "kind": "discount",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Break-even units",
+    "kind": "breakEven",
+    "unit": "units"
+  },
+  {
+    "name": "Conversion rate",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Average order value",
+    "kind": "ratio",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Ad cost per sale",
+    "kind": "ratio",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Return on ad spend",
+    "kind": "ratio",
+    "unit": "x"
+  },
+  {
+    "name": "Stock days cover",
+    "kind": "ratio",
+    "unit": "days"
+  },
+  {
+    "name": "Reorder quantity",
+    "kind": "mul",
+    "unit": "units"
+  },
+  {
+    "name": "Shipping cost share",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Returns rate",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Revenue growth",
+    "kind": "percentChange",
+    "unit": "%"
+  },
+  {
+    "name": "Price including VAT",
+    "kind": "vat",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Bundle savings",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Inventory value",
+    "kind": "mul",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Sell-through rate",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Profit per order",
+    "kind": "margin",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Monthly profit",
+    "kind": "margin",
+    "unit": "\u20ac"
+  }
+]
